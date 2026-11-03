@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-10-30T09:57:29.642Z",
+  "exported_at": "2026-11-03T10:48:44.373Z",
   "files": [
     {
       "key": "active-numbers-in-regal-as-of-6-25-26.md",
@@ -138,6 +138,12 @@
       "title": "Faxing Medical Record Requests (DRAFT—- EDIT/video needed)",
       "notion_id": "3d1b5943-d52d-80d3-b69b-d3b69b557370",
       "last_edited": "2026-09-04T20:27:00.000Z"
+    },
+    {
+      "key": "faxing-records-for-diagnostic-orders.md",
+      "title": "Faxing Records for Diagnostic Orders",
+      "notion_id": "40cb5943-d52d-80ee-adae-e407a38a3498",
+      "last_edited": "2026-11-02T17:30:00.000Z"
     },
     {
       "key": "first-visit-scheduling.md",
