@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-11-03T10:48:44.373Z",
+  "exported_at": "2026-11-04T10:50:28.052Z",
   "files": [
     {
       "key": "active-numbers-in-regal-as-of-6-25-26.md",
@@ -59,7 +59,7 @@
       "key": "chart-prep-initial-follow-up-visits.md",
       "title": "📋 Chart Prep — Initial & Follow-Up Visits",
       "notion_id": "344b5943-d52d-8157-bc76-d44367c1b9ba",
-      "last_edited": "2026-08-31T22:58:00.000Z"
+      "last_edited": "2026-11-03T11:47:00.000Z"
     },
     {
       "key": "clinic-environment-standards.md",
@@ -134,10 +134,10 @@
       "last_edited": "2026-09-01T02:24:00.000Z"
     },
     {
-      "key": "faxing-medical-record-requests-draft-edit-video-needed.md",
-      "title": "Faxing Medical Record Requests (DRAFT—- EDIT/video needed)",
+      "key": "faxing-medical-record-requests.md",
+      "title": "Faxing Medical Record Requests",
       "notion_id": "3d1b5943-d52d-80d3-b69b-d3b69b557370",
-      "last_edited": "2026-09-04T20:27:00.000Z"
+      "last_edited": "2026-11-03T12:19:00.000Z"
     },
     {
       "key": "faxing-records-for-diagnostic-orders.md",
@@ -445,6 +445,11 @@
       "key": "danvers-clinic-follow-up-scheduling.md",
       "since": "2026-09-15T08:41:00.268Z",
       "notion_id": "3dbb5943-d52d-80e8-8e51-cd377685c47e"
+    },
+    {
+      "key": "faxing-medical-record-requests-draft-edit-video-needed.md",
+      "since": "2026-11-04T10:50:28.052Z",
+      "notion_id": "3d1b5943-d52d-80d3-b69b-d3b69b557370"
     }
   ]
 }
