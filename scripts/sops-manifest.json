@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-11-05T10:48:06.664Z",
+  "exported_at": "2026-11-19T11:33:37.266Z",
   "files": [
     {
       "key": "active-numbers-in-regal-as-of-6-25-26.md",
@@ -137,13 +137,13 @@
       "key": "faxing-medical-record-requests.md",
       "title": "Faxing Medical Record Requests",
       "notion_id": "3d1b5943-d52d-80d3-b69b-d3b69b557370",
-      "last_edited": "2026-11-03T12:19:00.000Z"
+      "last_edited": "2026-11-09T14:23:00.000Z"
     },
     {
       "key": "faxing-records-for-diagnostic-orders.md",
       "title": "Faxing Records for Diagnostic Orders",
       "notion_id": "40cb5943-d52d-80ee-adae-e407a38a3498",
-      "last_edited": "2026-11-04T20:31:00.000Z"
+      "last_edited": "2026-11-18T20:18:00.000Z"
     },
     {
       "key": "first-visit-scheduling.md",
@@ -164,10 +164,16 @@
       "last_edited": "2026-08-31T23:17:00.000Z"
     },
     {
+      "key": "how-to-create-a-creyos-patient-account-assessment-link.md",
+      "title": "How to Create a Creyos Patient Account & Assessment Link",
+      "notion_id": "41cb5943-d52d-8143-891c-ea09b94621c9",
+      "last_edited": "2026-11-18T22:43:00.000Z"
+    },
+    {
       "key": "how-to-place-close-out-a-manual-outbound-call-in-regal.md",
       "title": "☎️ How to Place & Close Out a Manual Outbound Call in Regal",
       "notion_id": "408b5943-d52d-81eb-b371-cabe46a329e7",
-      "last_edited": "2026-10-29T15:04:00.000Z"
+      "last_edited": "2026-11-18T20:01:00.000Z"
     },
     {
       "key": "imaging-order-requirements-amyloid-pet-mri-checklist-draft-needs-review.md",
@@ -353,7 +359,7 @@
       "key": "pre-visit-phone-call-script-initial-visits.md",
       "title": "Pre-Visit Phone Call Script – Initial Visits",
       "notion_id": "40eb5943-d52d-804a-81cf-c61337c83329",
-      "last_edited": "2026-11-04T13:08:00.000Z"
+      "last_edited": "2026-11-10T23:10:00.000Z"
     },
     {
       "key": "preferred-lab-imaging-pharmacy-capture-draft-needs-review.md",
