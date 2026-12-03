@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-01T20:57:06.920Z",
+  "exported_at": "2026-12-03T02:04:53.078Z",
   "files": [
     {
       "key": "active-numbers-in-regal-as-of-6-25-26.md",
@@ -53,7 +53,7 @@
       "key": "care-navigation-resource-hub-draft.md",
       "title": "Care Navigation Resource Hub — DRAFT",
       "notion_id": "f8cb5943-d52d-82e5-8381-81c1cde89ec1",
-      "last_edited": "2026-12-01T14:39:00.000Z"
+      "last_edited": "2026-12-02T14:30:00.000Z"
     },
     {
       "key": "care-navigation-tools.md",
@@ -258,6 +258,24 @@
       "title": "📋 Managing the Clinical Inbox",
       "notion_id": "3acb5943-d52d-81e3-b911-d16e0c32aad9",
       "last_edited": "2026-09-01T20:09:00.000Z"
+    },
+    {
+      "key": "mindspan-care-navigation-care-plan-visit-99483.md",
+      "title": "Mindspan Care Navigation — Care Plan Visit (99483)",
+      "notion_id": "20db5943-d52d-824d-8ee7-0117de1816d0",
+      "last_edited": "2026-12-02T14:30:00.000Z"
+    },
+    {
+      "key": "mindspan-care-navigation-decide-visit-99215.md",
+      "title": "Mindspan Care Navigation — Decide Visit (99215)",
+      "notion_id": "251b5943-d52d-8318-b900-81a7c30a9c8d",
+      "last_edited": "2026-12-02T14:30:00.000Z"
+    },
+    {
+      "key": "mindspan-care-navigation-discover-visit-99205.md",
+      "title": "Mindspan Care Navigation — Discover Visit (99205)",
+      "notion_id": "b56b5943-d52d-83c8-8c5c-015198bf92b6",
+      "last_edited": "2026-12-02T14:30:00.000Z"
     },
     {
       "key": "mindspan-patient-portal.md",
